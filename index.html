@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZZ 的成長紀錄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar" aria-label="主要導覽">
+      <a class="brand" href="#top" aria-label="ZZ 的成長紀錄首頁">ZZ</a>
+      <div class="nav-links">
+        <a href="#timeline">年份</a>
+        <a href="#timeline">照片</a>
+        <a href="#timeline">影片</a>
+      </div>
+    </nav>
+
+    <section id="top" class="hero-content">
+      <p class="eyebrow">Growth Album</p>
+      <h1>ZZ 的成長紀錄</h1>
+      <p class="hero-copy">把每一年、每一個月的照片、影片和小故事整理在同一個地方，慢慢累積成一份會長大的家庭相簿。</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#timeline">看年份</a>
+        <a class="button secondary" href="#how-to-add">新增紀錄</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="intro band">
+      <div class="section-head">
+        <p class="eyebrow">Memory Map</p>
+        <h2>一年十二格，留下每個月的樣子</h2>
+      </div>
+      <div class="intro-grid" aria-label="成長摘要">
+        <article>
+          <span>01</span>
+          <h3>每月照片</h3>
+          <p>每個月份都能放入代表照片，保留生日、旅行、學校與日常瞬間。</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>每月影片</h3>
+          <p>加入當月短片，記錄聲音、笑容和動作的變化。</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>每月故事</h3>
+          <p>每月寫幾句話，讓相簿不只是看照片，也能讀到當時的心情。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+      <div class="section-head">
+        <p class="eyebrow">Timeline</p>
+        <h2>ZZ 的年份時間軸</h2>
+      </div>
+      <div class="year-filter" aria-label="選擇年份">
+        <button class="year-chip active" type="button" data-year="all">全部</button>
+        <button class="year-chip" type="button" data-year="2026">2026</button>
+        <button class="year-chip" type="button" data-year="2025">2025</button>
+        <button class="year-chip" type="button" data-year="2024">2024</button>
+        <button class="year-chip" type="button" data-year="2023">2023</button>
+        <button class="year-chip" type="button" data-year="2022">2022</button>
+        <button class="year-chip" type="button" data-year="2021">2021</button>
+      </div>
+
+      <div class="timeline">
+        <article class="year-card" data-year="2026">
+          <div class="year-marker">2026</div>
+          <div class="year-content monthly-year">
+            <div class="year-text">
+              <p class="eyebrow">Current Year</p>
+              <h3>2026 每月紀錄</h3>
+              <p>每一個月都能放照片、影片和故事。檔名照月份放好後，內容會出現在對應專區。</p>
+            </div>
+            <div class="month-grid" data-months-for="2026"></div>
+          </div>
+        </article>
+
+        <article class="year-card" data-year="2025">
+          <div class="year-marker">2025</div>
+          <div class="year-content monthly-year">
+            <div class="year-text">
+              <p class="eyebrow">Growing Up</p>
+              <h3>2025 每月紀錄</h3>
+              <p>可以放上戶外活動、節日、家人合照，並寫下當月最常說的話、最喜歡的玩具或最愛的食物。</p>
+            </div>
+            <div class="month-grid" data-months-for="2025"></div>
+          </div>
+        </article>
+
+        <article class="year-card" data-year="2024">
+          <div class="year-marker">2024</div>
+          <div class="year-content monthly-year">
+            <div class="year-text">
+              <p class="eyebrow">First Memories</p>
+              <h3>2024 每月紀錄</h3>
+              <p>把最早期的照片、影片和家人的祝福依月份整理，未來回來看會很有溫度。</p>
+            </div>
+            <div class="month-grid" data-months-for="2024"></div>
+          </div>
+        </article>
+
+        <article class="year-card" data-year="2023">
+          <div class="year-marker">2023</div>
+          <div class="year-content monthly-year">
+            <div class="year-text">
+              <p class="eyebrow">Little Steps</p>
+              <h3>2023 每月紀錄</h3>
+              <p>把這一年每個月的生活片段慢慢補上，包含照片、影片和當時的小故事。</p>
+            </div>
+            <div class="month-grid" data-months-for="2023"></div>
+          </div>
+        </article>
+
+        <article class="year-card" data-year="2022">
+          <div class="year-marker">2022</div>
+          <div class="year-content monthly-year">
+            <div class="year-text">
+              <p class="eyebrow">Tiny Memories</p>
+              <h3>2022 每月紀錄</h3>
+              <p>這裡可以整理更早期的成長畫面，讓每個月份都有自己的位置。</p>
+            </div>
+            <div class="month-grid" data-months-for="2022"></div>
+          </div>
+        </article>
+
+        <article class="year-card" data-year="2021">
+          <div class="year-marker">2021</div>
+          <div class="year-content monthly-year">
+            <div class="year-text">
+              <p class="eyebrow">Beginning</p>
+              <h3>2021 每月紀錄</h3>
+              <p>從 2021 年開始留下每個月份的照片、影片與故事，讓 ZZ 的成長軌跡更完整。</p>
+            </div>
+            <div class="month-grid" data-months-for="2021"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-to-add" class="guide-section">
+      <div class="section-head">
+        <p class="eyebrow">Update</p>
+        <h2>之後怎麼新增每月紀錄</h2>
+      </div>
+      <div class="guide-list">
+        <p><strong>照片：</strong>放到 <code>assets/photos/</code>，例如 <code>2026-03-01.jpg</code>、<code>2026-03-02.jpg</code>。</p>
+        <p><strong>影片：</strong>放到 <code>assets/videos/</code>，例如 <code>2026-03.mp4</code>。</p>
+        <p><strong>故事：</strong>到 <code>script.js</code> 的 <code>memoryStories</code> 裡修改年份與月份文字。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for ZZ. 每一年，都值得被好好保存。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
